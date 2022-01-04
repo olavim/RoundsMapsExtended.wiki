@@ -125,7 +125,7 @@ class EditorMyObjectBP : EditorSpatialMapObjectBlueprint<MySpatialObject> { }
 
 Quite simple this time around, no?
 
-## Registering custom blueprints in MapsExtended
+## Registering custom blueprints
 
 MapsExtended will almost automatically find your blueprints that have the attributes `MapObjectBlueprint` and `EditorMapObjectBlueprint`. You just need to tell MapsExtended to look into your mod's assembly. This is quite simple: you just have to call `MapsExtended.instance.RegisterMapObjects` in your BepInEx plugin's `Awake` method. For example:
 
