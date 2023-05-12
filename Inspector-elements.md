@@ -1,6 +1,6 @@
 Inspector elements define how a property should be drawn in the editor inspector window. An inspector element is a class that implements the `IInspectorElement` interface.
 
-Defining an inspector element for your map object property is heavily recommended, but not mandatory. While you can draw convenient widgets using action handlers, they are very situational and it usually doesn't make sense to add needless clutter in the editor, especially if same level of convenience can be attained with an inspector element.
+Defining an inspector element for your map object property is heavily recommended, but not mandatory.
 
 Let's continue with our previous example map object property `MassProperty` and implement an inspector element for it from the ground up:
 

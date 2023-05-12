@@ -38,6 +38,8 @@ To link an in-game serializer to the property, we give the serializer the `[Prop
 
 To also link an editor serializer to the property, we give the serializer the `[EditorPropertySerializer(typeof(MassProperty))]` attribute, and have it implement `IPropertyWriter<MassProperty>` and `IPropertyReader<MassProperty>`. The editor serializer needs to know how to both read and write the property to/from a GameObject.
 
+Classes with these attributes will be automatically registered when MapsExtended is loaded.
+
 This is all you need to create your own map object property in its bare minimum. You can now add this property to your map object's data representation and it will control the map object's rigidbody mass. However, as you might have wondered, the property isn't currently particularly useful. Basically if you add the property to your map object, the map object's mass gets set to `100`, but you have no way of changing the value.
 
-The next pages will talk about action handlers and inspector elements.
+The next page will talk about inspector elements.

@@ -16,6 +16,33 @@ public class MyObjectData : MapObjectData
 
 If position, scale, and rotation is all you need to represent your map object, then your data class can simply inherit the `SpatialMapObjectData` class, which also makes the map object animatable.
 
+## Two properties of the same type are not allowed
+
+A map object data class **cannot** have two map object properties of the same type.
+
+```csharp
+public class MyObjectData : MapObjectData
+{
+	// Not allowed: two properties of the same type
+	public PositionProperty position1 = new PositionProperty();
+	public PositionProperty position2 = new PositionProperty();
+}
+
+public class MyPositionProperty : PositionProperty { }
+
+public class MyObjectData2 : MapObjectData
+{
+	// Allowed.
+	// Note that the serializers of `PositionProperty` are not inherited on `MyPositionProperty`!!
+	public PositionProperty position1 = new PositionProperty();
+	public MyPositionProperty position2 = new MyPositionProperty();
+}
+```
+
+The property type should signify the exact property you are referring to. If your data class should have a "position1" and "position2" that are conceptually independent of each other, then you should also make your custom properties `Position1Property` and `Position2Property`. Implementation isn't difficult in practice since you can just inherit from the existing classes that `PositionProperty` uses.
+
+If, in this example, "position1" and "position2" are somehow related to each other, then you should might consider creating just a single property containing the two positions. The advantage of this technique is the ability to have just a single inspector element controlling the two positions.
+
 ## Notes on serialization
 
 The project uses the [Odin serializer](https://odininspector.com/odin-serializer) to serialize map objects to/from files. Your data classes do not need the `[Serializable]` attribute, but you should assume Unity's serialization rules are otherwise followed.
