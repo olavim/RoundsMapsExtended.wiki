@@ -2,6 +2,9 @@
 namespace MapsExt.Properties
 {
 	public class PositionProperty : ValueProperty<Vector2>, ILinearProperty<PositionProperty>
+	{
+		public override Vector2 Value { get; }
+	}
 }
 ```
 

@@ -2,6 +2,9 @@
 namespace MapsExt.Properties
 {
 	public class RotationProperty : ValueProperty<float>, ILinearProperty<RotationProperty>
+	{
+		public override float Value { get; }
+	}
 }
 ```
 

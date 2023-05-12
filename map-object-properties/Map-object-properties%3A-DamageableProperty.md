@@ -2,6 +2,9 @@
 namespace MapsExt.Properties
 {
 	public class DamageableProperty : ValueProperty<bool>
+	{
+		public override bool Value { get; }
+	}
 }
 ```
 

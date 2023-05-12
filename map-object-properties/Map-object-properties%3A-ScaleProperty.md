@@ -2,6 +2,9 @@
 namespace MapsExt.Properties
 {
 	public class ScaleProperty : ValueProperty<Vector2>, ILinearProperty<ScaleProperty>
+	{
+		public override Vector2 Value { get; }
+	}
 }
 ```
 
