@@ -1,4 +1,4 @@
-* [Home](/)
+* [Home](Home)
 * [Map objects](Map-objects%3A-overview)
   * [Data](Map-objects%3A-data)
   * [Properties](Map-objects%3A-properties)
