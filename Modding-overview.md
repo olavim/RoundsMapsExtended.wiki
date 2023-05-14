@@ -8,6 +8,16 @@ You might find these guides a bit dense and difficult to follow. I recommend loo
 
 You can use this page as a cheat sheet for all the terminology used in the code (and these guides). This page also contains links to relevant parts in the source code to help you navigate faster.
 
+## Recommended reading order
+
+1. [Map objects: Overview](https://github.com/olavim/RoundsMapsExtended/wiki/Map-objects%3A-overview)
+1. [Map objects: Data](https://github.com/olavim/RoundsMapsExtended/wiki/Map-objects%3A-data)
+1. [Map objects: Properties](https://github.com/olavim/RoundsMapsExtended/wiki/Map-objects%3A-properties)
+1. [Inspector elements](https://github.com/olavim/RoundsMapsExtended/wiki/Inspector-elements)
+1. [Editor events](https://github.com/olavim/RoundsMapsExtended/wiki/Editor-events)
+
+Use this page as supplementary material.
+
 ## Terminology
 
 ### Map object
