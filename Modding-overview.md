@@ -1,7 +1,5 @@
 ## Introduction
 
-Welcome to the MapsExtended wiki!
-
 Here you will find information about the project's architecture and how to write your own extensions for MapsExtended.
 
 You might find these guides a bit dense and difficult to follow. I recommend looking at the source code to get your bearings faster without all the abstract mumbo-jumbo I'm sometimes forced to write.
