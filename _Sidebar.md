@@ -1,3 +1,4 @@
+* [Home](Home)
 * [Modding overview](Modding-overview)
   * [Introduction](Modding-overview#introduction)
   * [Terminology](Modding-overview#terminology)
