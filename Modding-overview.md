@@ -4,9 +4,7 @@ Welcome to the MapsExtended wiki!
 
 Here you will find information about the project's architecture and how to write your own extensions for MapsExtended.
 
-## Note from the author
-
-You might find these guides a bit dense and difficult to follow. I recommend looking at the source code to get your bearings faster without all the abstract mumbo-jumbo I'm sometimes forced to write in these guides.
+You might find these guides a bit dense and difficult to follow. I recommend looking at the source code to get your bearings faster without all the abstract mumbo-jumbo I'm sometimes forced to write.
 
 You can use this page as a cheat sheet for all the terminology used in the code (and these guides). This page also contains links to relevant parts in the source code to help you navigate faster.
 
