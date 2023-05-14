@@ -44,7 +44,7 @@ public class EditorMyObject : IMapObject
 
 ### Object
 
-Sometimes in the source code (especially in [MapEditor.cs](https://github.com/olavim/RoundsMapsExtended/blob/master/MapsExtended.Editor/src/MapEditor.cs)) you can see references to "objects" instead of "map objects", for example `MapEditor.SelectedObjects` vs `MapEditor.SelectedMapObjects`. Here "object" refers to an actionable part of a map object. For example a rope is a map object, but it's convenient to be able to select and modify the rope's two endpoints separately. In this case the map object consists of two "objects".
+Sometimes in the source code (especially in [MapEditor.cs](https://github.com/olavim/RoundsMapsExtended/blob/master/MapsExtended.Editor/src/MapEditor.cs)) you can see references to "objects" instead of "map objects", for example `MapEditor.SelectedObjects` vs `MapEditor.SelectedMapObjects`. Here "object" refers to an actionable part of a map object. For example a rope is a map object, but it's convenient to be able to select and modify the rope's two endpoints separately. In this case the rope consists of two "objects".
 
 ### Map object data
 
