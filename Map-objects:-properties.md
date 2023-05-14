@@ -43,6 +43,6 @@ Classes with these attributes will be automatically registered when MapsExtended
 This is all you need to create your own map object property in its bare minimum. You can now add this property to your map object's data representation and it will control the map object's rigidbody mass. However, as you might have wondered, the property isn't currently particularly useful. Basically if you add the property to your map object, the map object's mass gets set to `100`, but you have no way of changing the value.
 
 ## Next steps
-
+- [Available properties](https://github.com/olavim/RoundsMapsExtended/tree/master/MapsExtended.Core/src/MapObjectProperties)
 - [Inspector elements](Inspector-elements) will allow you to modify your properties within the editor.
 - [Editor events](Editor-events) can be leveraged to create all kinds of custom behaviours in the editor.
