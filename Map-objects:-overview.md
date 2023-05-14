@@ -41,4 +41,6 @@ The map object's in-game and editor representations are registered with the `Map
 
 ## Next steps
 
-The above section describes the setup in a very high level. We will delve down to specifics in the following pages.
+The above section describes the setup in a very high level. We'll delve down to specifics in the following pages:
+- [Map object data](Map-objects%3A-data)
+- [Map object properties](Map-objects%3A-properties)
