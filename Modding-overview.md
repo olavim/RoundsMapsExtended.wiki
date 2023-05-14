@@ -51,7 +51,7 @@ Sometimes in the source code (especially in [MapEditor.cs](https://github.com/ol
 A serializable representation of a map object. It contains all the relevant information of a map object so that it can be written to and read from a file, and translated to/from a Unity `GameObject` instance.
 
 - See [Map objects: Data](https://github.com/olavim/RoundsMapsExtended/wiki/Map-objects%3A-data) for further info. The page also has important notes on serialization I don't want to repeat on this page.
-- See [`MapsExtended.Core/src/MapObjects`](https://github.com/olavim/RoundsMapsExtended/tree/master/MapsExtended.Core/src/MapObjects) for the built-in map objects. The map object and its map object data classes are always in the same file. You might find [MapsExtended.Core/src/MapObjects/SpatialMapObjectData.cs](https://github.com/olavim/RoundsMapsExtended/blob/master/MapsExtended.Core/src/MapObjects/SpatialMapObjectData.cs) especially useful: if your map object can simply be defined by position, size, and rotation, you can inherit from `SpatialMapObjectData` and your data class is done.
+- See [`MapsExtended.Core/src/MapObjects`](https://github.com/olavim/RoundsMapsExtended/tree/master/MapsExtended.Core/src/MapObjects) for the built-in map objects. The map object and its map object data classes are always in the same file. You might find [`SpatialMapObjectData`](https://github.com/olavim/RoundsMapsExtended/blob/master/MapsExtended.Core/src/MapObjects/SpatialMapObjectData.cs) especially useful: if your map object can simply be defined by position, size, and rotation, you can inherit from `SpatialMapObjectData` and your data class is done.
 
 ### Map object property
 
