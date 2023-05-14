@@ -35,7 +35,7 @@ In the data representation you define the map object's properties, such as posit
 
 How each property is translated might differ substantially between the in-game and editor environments. For example if a map object has a "rotation" property, we might also want to attach some kind of widget to the map object that lets us rotate the map object with our mouse in the editor. For this reason, you must define separate protocols for translating map object properties to/from Unity GameObjects in the in-game and editor environments. Map object properties will be explained in more depth separately.
 
-The map object's in-game and editor representations define a Unity GameObject that should be instantiated for the map object, and what should be done to it right after instantiation.
+The map object's in-game and editor representations define a Unity GameObject that should be instantiated for the map object (`IMapObject.Prefab`), and what should be done to it right after instantiation (`IMapObject.OnInstantiate(GameObject instance)`).
 
 The map object's in-game and editor representations are registered with the `MapObject` and `EditorMapObject` attributes. The attributes should be given the data representation class's type as an argument. Classes registered this way must also implement the `IMapObject` interface. MapsExtended will go through all of the loaded assemblies and automatically loads classes with these attributes.
 
