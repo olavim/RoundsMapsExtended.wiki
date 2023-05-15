@@ -42,9 +42,11 @@ public class EditorMyObject : IMapObject
 - See [Map objects: Overview](Map-objects%3A-overview) for further info.
 - See [MapsExtended.Core/src/MapObjects](https://github.com/olavim/RoundsMapsExtended/tree/master/MapsExtended.Core/src/MapObjects) for the built-in map objects. See [MapsExtended.Editor/src/MapObjects/EditorMapObjects.cs](https://github.com/olavim/RoundsMapsExtended/blob/master/MapsExtended.Editor/src/MapObjects/EditorMapObjects.cs) for their editor counterparts.
 
-### Object
+### Map object part
 
-Sometimes in the source code (especially in [MapEditor.cs](https://github.com/olavim/RoundsMapsExtended/blob/master/MapsExtended.Editor/src/MapEditor.cs)) you can see references to "objects" instead of "map objects", for example `MapEditor.SelectedObjects` vs `MapEditor.SelectedMapObjects`. Here "object" refers to an actionable part of a map object. For example a rope is a map object, but it's convenient to be able to select and modify the rope's two endpoints separately. In this case the rope consists of two "objects".
+A map object part is a game object component that defines a selectable part of a map object. Every map object has at least one map object part. An example of a _multipart map object_ (a map object with multiple map object parts) is the rope, which has two map object parts: the start and end anchors.
+
+- See [Map objects: Overview](Map-objects%3A-overview#map-object-parts) for further info.
 
 ### Map object data
 
