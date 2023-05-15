@@ -51,6 +51,8 @@ You don't need to add the `MapObjectPart` component manually if your map object'
 
 Good places to add the `MapObjectPart` component are directly in the map object's prefab, or in `IMapObject.OnInstantiate`.
 
+When you click somewhere in the editor, a map object part becomes selected if you click on a collider and the collider's game object has a `MapObjectPart` component. When you add a `MapObjectPart` on a game object, a `BoxCollider2D` is automatically added on the game object if it doesn't already have some `Collider2D` component.
+
 ## Next steps
 
 The above section describes the setup in a very high level. We'll delve down to specifics in the following pages:
