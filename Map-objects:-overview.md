@@ -39,6 +39,18 @@ The map object's in-game and editor representations define a Unity GameObject th
 
 The map object's in-game and editor representations are registered with the `MapObject` and `EditorMapObject` attributes. The attributes should be given the data representation class's type as an argument. Classes registered this way must also implement the `IMapObject` interface. MapsExtended will go through all of the loaded assemblies and automatically loads classes with these attributes.
 
+## Map object parts
+
+A map object part is a game object component that defines a selectable part of a map object. Every map object has at least one map object part. An example of a _multipart map object_ (a map object with multiple map object parts) is the rope, which has two map object parts: the start and end anchors.
+
+You must add the [`MapObjectPart`](https://github.com/olavim/RoundsMapsExtended/blob/master/MapsExtended.Editor/src/MapObjects/MapObjectPart.cs) component to your map object manually when
+- You are creating a multipart map object. You must add the `MapObjectPart` component to each part manually.
+- The selectable part of the map object should be some child game object within the map object.
+
+You don't need to add the `MapObjectPart` component manually if your map object's root game object should be the only selectable part.
+
+Good places to add the `MapObjectPart` component are directly in the map object's prefab, or in `IMapObject.OnInstantiate`.
+
 ## Next steps
 
 The above section describes the setup in a very high level. We'll delve down to specifics in the following pages:
