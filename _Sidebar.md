@@ -3,7 +3,7 @@
   * [Introduction](Modding-overview#introduction)
   * [Terminology](Modding-overview#terminology)
     * [Map object](Modding-overview#map-object)
-    * [Object](Modding-overview#object)
+    * [Map object part](Modding-overview#map-object-part)
     * [Map object data](Modding-overview#map-object-data)
     * [Map object property](Modding-overview#map-object-property)
     * [Map object property serializer](Modding-overview#map-object-property-serializer)
